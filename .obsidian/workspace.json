@@ -1,0 +1,207 @@
+{
+  "main": {
+    "id": "aea70dc71926d5b3",
+    "type": "split",
+    "children": [
+      {
+        "id": "8c4ead9b2a59547e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f6648fdba32f20b3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Taxonomy/Archaea/Archaea.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Archaea"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "113c6f539f5406ff",
+    "type": "split",
+    "children": [
+      {
+        "id": "520db7e9e6e6e954",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1aeb3a65f637e905",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "30a34b63d4dbba5e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "16117cf526c5bcb0",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "16848644ce3a49b0",
+    "type": "split",
+    "children": [
+      {
+        "id": "27063aff4a3a69bd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fd227d1f8a43aaaf",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "a73aa1f724bcd4b6",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "18886bf8e8c0aa5b",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "aa728dcffdc01c86",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "c89e7f7a0c6ec0db",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "f6648fdba32f20b3",
+  "lastOpenFiles": [
+    "ToC.md",
+    "Chemistry",
+    "Taxonomy/Nomenclatures.md~",
+    "ToC.md~",
+    "Taxonomy/Prokaryotes/Prokaryotes.md",
+    "Taxonomy/Archaea/Archaea.md~",
+    "Taxonomy/Archaea/Archaea.md",
+    "Taxonomy/Prokaryotes/Bacterial metabolism.md",
+    "Taxonomy/Prokaryotes/Prokaryotes.md~",
+    "Taxonomy/Prokaryotes/Bacterial symbiotic relationships.md~",
+    "Taxonomy/Prokaryotes/1767621504-PCXG.md",
+    "Taxonomy/Prokaryotes/Bacterial symbiotic relationships.md",
+    "Taxonomy/Prokaryotes/Prokaryotic reproduction.md~",
+    "Taxonomy/Prokaryotes/Bacterial metabolism.md~",
+    "Taxonomy/Virus/Virus.md",
+    "Taxonomy/Virus/Viral reproduction.md",
+    "Taxonomy/Virus/Viral reproduction.md~",
+    "Taxonomy/Prokaryotes/Prokaryotic reproduction.md",
+    "Taxonomy/Virus/Virus.md~",
+    "Taxonomy/Nomenclatures.md",
+    "Taxonomy.md"
+  ]
+}
